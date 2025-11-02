@@ -1,0 +1,48 @@
+1. Caderno
+Características: cor da capa, número de folhas, tamanho, marca.
+Ações: abrir, fechar, escrever, rasgar folha.
+
+
+2. Videogame
+Características: marca, modelo, armazenamento, cor.
+Ações: ligar, desligar, executar jogo, salvar.
+
+
+3. Fone de Ouvido
+Características: headset, cor, marca.
+Ações: tocar música, pausar, aumentar volume, reduzir volume.
+
+
+4. Gabinete 
+Características: tamanho, cor, material, número de ventoinhas.
+Ações: ligar LED, resfriar componentes, abrigar peças.
+
+
+5. Mouse
+Características: cor, DPI, marca.
+Ações: mover cursor, clicar, rolar, conectar.
+
+
+6. Carregador
+Características: potência, tipo de cabo, voltagem, marca
+Ações: carregar, conectar, desligar, transferir energia
+
+
+7. Camisa
+Características: cor, tamanho, tecido, marca.
+Ações: vestir, lavar, secar, dobrar.
+
+
+8. Chinelo
+Características: cor, número, material, marca.
+Ações: calçar, andar, tirar, limpar.
+
+
+9. Toalha
+Características: cor, tamanho, material, espessura.
+Ações: enxugar, dobrar, lavar, estender.
+
+
+10. Copo
+Características: material, cor, capacidade, formato.
+Ações: encher, esvaziar, lavar, segurar líquido.
